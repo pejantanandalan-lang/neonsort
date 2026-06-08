@@ -1,0 +1,17 @@
+{
+  "name": "neonsort",
+  "version": "0.1.0",
+  "description": "Neon-colored terminal sorting visualizer",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4",
+    "tsx": "^4.7"
+  }
+}
